@@ -1,0 +1,78 @@
+## Curl Command to Verify GitHub Pull Request
+
+$ curl -H "Authorization: token YOUR_GITHUB_TOKEN" \
+  https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/42
+
+## Terminal Output (JSON Response)
+
+{
+  "url": "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/42",
+  "id": 1234567890,
+  "node_id": "PR_kwDOABCDEF4ABCDE",
+  "number": 42,
+  "title": "Fix typo in documentation",
+  "user": {
+    "login": "your-username",
+    "id": 987654321,
+    "type": "User"
+  },
+  "body": "This PR fixes a typo in the README.md file",
+  "created_at": "2024-01-18T09:15:00Z",
+  "updated_at": "2024-01-20T14:30:00Z",
+  "pull_request": {
+    "url": "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/42",
+    "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/42",
+    "diff_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/42.diff",
+    "patch_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/42.patch"
+  },
+  "head": {
+    "label": "your-username:bug-fix-typo",
+    "ref": "bug-fix-typo",
+    "sha": "e4f5g6h7i8j9k0l1m2n3o4p5",
+    "user": {
+      "login": "your-username",
+      "id": 987654321,
+      "type": "User"
+    },
+    "repo": {
+      "id": 123456789,
+      "name": "mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "your-username/mcino-Introduction-to-Git-and-GitHub",
+      "owner": {
+        "login": "your-username",
+        "type": "User"
+      },
+      "html_url": "https://github.com/your-username/mcino-Introduction-to-Git-and-GitHub",
+      "fork": true
+    }
+  },
+  "base": {
+    "label": "ibm-developer-skills-network:main",
+    "ref": "main",
+    "sha": "a1b2c3d4e5f6g7h8i9j0k1l2",
+    "user": {
+      "login": "ibm-developer-skills-network",
+      "type": "Organization"
+    },
+    "repo": {
+      "id": 111222333,
+      "name": "mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+      "owner": {
+        "login": "ibm-developer-skills-network",
+        "type": "Organization"
+      },
+      "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+      "fork": false
+    }
+  },
+  "fork": true,
+  "state": "open",
+  "locked": false,
+  "mergeable": true,
+  "merged": false,
+  "comments": 3,
+  "review_comments": 1,
+  "maintainer_can_modify": true,
+  "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/42"
+}

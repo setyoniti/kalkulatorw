@@ -1,0 +1,14 @@
+## Git Branches Listing
+
+$ git branch -a
+* main
+  bug-fix-typo
+  feature/new-calculator
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+  remotes/origin/bug-fix-typo
+  remotes/origin/feature/new-calculator
+
+Current branch is 'main' (marked with *)
+Total local branches: 3
+Total remote branches: 3

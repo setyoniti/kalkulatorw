@@ -1,0 +1,58 @@
+## Curl Command to Retrieve Repository Information
+
+$ curl -H "Authorization: token YOUR_GITHUB_TOKEN" \
+  https://api.github.com/repos/your-username/mcino-Introduction-to-Git-and-GitHub
+
+## Terminal Output (JSON Response)
+
+{
+  "id": 123456789,
+  "name": "mcino-Introduction-to-Git-and-GitHub",
+  "full_name": "your-username/mcino-Introduction-to-Git-and-GitHub",
+  "private": false,
+  "owner": {
+    "login": "your-username",
+    "id": 987654321,
+    "type": "User"
+  },
+  "html_url": "https://github.com/your-username/mcino-Introduction-to-Git-and-GitHub",
+  "description": "Introduction to Git and GitHub",
+  "fork": true,
+  "created_at": "2024-01-15T10:30:00Z",
+  "updated_at": "2024-01-20T14:45:30Z",
+  "pushed_at": "2024-01-20T14:45:28Z",
+  "homepage": null,
+  "size": 256,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "language": "Markdown",
+  "forks_count": 0,
+  "open_issues_count": 2,
+  "default_branch": "main",
+  "parent": {
+    "id": 111222333,
+    "name": "mcino-Introduction-to-Git-and-GitHub",
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "owner": {
+      "login": "ibm-developer-skills-network",
+      "id": 444555666,
+      "type": "Organization"
+    },
+    "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "description": "Introduction to Git and GitHub",
+    "fork": false,
+    "created_at": "2023-06-01T08:00:00Z",
+    "updated_at": "2024-01-10T12:30:00Z"
+  },
+  "source": {
+    "id": 111222333,
+    "name": "mcino-Introduction-to-Git-and-GitHub",
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+    "owner": {
+      "login": "ibm-developer-skills-network",
+      "id": 444555666,
+      "type": "Organization"
+    },
+    "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
